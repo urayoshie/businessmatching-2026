@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--css-->
     <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/assets/css/reset.css">
-    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/assets/css/common.css?v=251111">
-    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/assets/css/customize.css?v=251111">
+    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/assets/css/common.css?v=260712">
+    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/assets/css/customize.css?v=260826">
     <!--font-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,28 +29,25 @@
                                     <p class="menu_jp">お知らせ</p>
                                 </a>
                             </li>
-                            <li id="menu-item-46" class="program-menu menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-46">
-                                <a href="<?php echo home_url('/#program'); ?>" class="program-menu">
-                                    プログラム
+                            <li id="menu-item-46" class="program-menu menu-item menu-item-type-custom menu-item-object-custom menu-item-46">
+                                <a href="<?php echo home_url('/#new-event3'); ?>" class="program-menu">
+                                    イベント
                                 </a>
+                            </li>
+                            <li id="menu-item-46" class="program-menu menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-46">
+                                <p class="past-event-menu menu_jp">
+                                    過去のイベント
+                                </p>
                                 <div class="popmenu">
                                     <ul class="sub-menu">
                                         <li>
-                                            <a href="<?php echo home_url('/#new-event1'); ?>">第3回 協業マッチングイベント「建設DX」</a>
+                                            <button class="open-past-event-modal detail-btn" data-year="2024" type="button">2024年</button>
                                         </li>
                                         <li>
-                                            <a href="<?php echo home_url('/#program-au'); ?>">9月 現場見学会</a>
-                                        </li>
-                                        <li>
-                                            <a href="<?php echo home_url('/#new-event2'); ?>">第4回 協業マッチングイベント「建設DX」</a>
+                                            <button class="open-past-event-modal detail-btn" data-year="2025" type="button">2025年</button>
                                         </li>
                                     </ul>
                                 </div>
-                            </li>
-                            <li id="menu-item-50" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-50">
-                                <a href="javascript:void(0);" role="button" class="open-past-event-modal">
-                                    <p class="menu_jp">過去のイベント</p>
-                                </a>
                             </li>
                             <li id="menu-item-51" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-51">
                                 <a href="https://forms.office.com/e/SPYqBPiedx" target="_blank" rel="noopener noreferrer">
@@ -66,7 +63,7 @@
             </div>
         </div>
 
-        <!-- header_modal -->
+        <!-- menu_modal -->
         <section id="modalArea" class="modalArea">
             <div id="modalBg" class="modalBg">
                 <div class="modal__header">
@@ -80,25 +77,22 @@
                         </a>
                     </li>
                     <li>
-                        <a class="menu-btn" href="<?php echo home_url('/#program'); ?>">
-                            <p class="modal-menu__en">プログラム</p>
+                        <a class="menu-btn" href="<?php echo home_url('/#new-event3'); ?>">
+                            <p class="modal-menu__en">イベント</p>
                         </a>
-                        <ul class="modal-submenu">
-                            <li>
-                                <a href="<?php echo home_url('/#new-event1'); ?>">第3回 協業マッチングイベント「建設DX」</a>
-                            </li>
-                            <li>
-                                <a href="<?php echo home_url('/#program-au'); ?>">9月 現場見学会</a>
-                            </li>
-                            <li>
-                                <a href="<?php echo home_url('/#new-event2'); ?>">第4回 協業マッチングイベント「建設DX」</a>
-                            </li>
-                        </ul>
                     </li>
                     <li>
-                        <a href="javascript:void(0);" role="button" class="open-past-event-modal">
-                            <p class="modal-menu__en">過去のイベント</p>
-                        </a>
+                        <div class="menu-btn">
+                            <p class="modal-menu__en color-fade">過去のイベント</p>
+                        </div>
+                        <ul class="modal-submenu">
+                            <li>
+                                <button class="open-past-event-modal" data-year="2024" type="button">2024年</button>
+                            </li>
+                            <li>
+                                <button class="open-past-event-modal" data-year="2025" type="button">2025年</button>
+                            </li>
+                        </ul>
                     </li>
                     <li>
                         <a class="menu-btn" href="https://forms.office.com/e/SPYqBPiedx" target="_blank" rel="noopener noreferrer">
@@ -111,10 +105,8 @@
                         </a>
                     </li>
                 </ul>
-                <p class="copyright">© Copyright 2025 福岡市建設企業×スタートアップ<br>協業マッチング支援プログラム</p>
+                <p class="copyright">© Copyright 2026 福岡市建設企業×スタートアップ<br>協業マッチング支援プログラム</p>
             </div>
         </section>
-        <!-- header_modal ここまで -->
-        <!-- ptivacy-modal テンプレート読み込み -->
-        <?php get_template_part('template-parts/privacy-modal'); ?>
+        <!-- menu_modal ここまで -->
     </header>
