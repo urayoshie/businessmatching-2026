@@ -9,25 +9,20 @@
                         </a>
                     </li>
                     <li>
-                        <a href="<?php echo home_url('/#program'); ?>">
-                            <p>プログラム</p>
+                        <a href="<?php echo home_url('/#new-event3'); ?>">
+                            <p>イベント</p>
                         </a>
-                        <ul class="footer-submenu">
-                            <li>
-                                <a href="<?php echo home_url('/#new-event1'); ?>">第3回 協業マッチングイベント「建設DX」</a>
-                            </li>
-                            <li>
-                                <a href="<?php echo home_url('/#program-au'); ?>">9月 現場見学会</a>
-                            </li>
-                            <li>
-                                <a href="<?php echo home_url('/#new-event2'); ?>">第4回 協業マッチングイベント「建設DX」</a>
-                            </li>
-                        </ul>
                     </li>
                     <li>
-                        <a href="javascript:void(0);" role="button" class="open-past-event-modal">
-                            <p>過去のイベント</p>
-                        </a>
+                        <p class="color-fade">過去のイベント</p>
+                        <ul class="footer-submenu">
+                            <li>
+                                <button class="open-past-event-modal" data-year="2024" type="button">2024年</button>
+                            </li>
+                            <li>
+                                <button class="open-past-event-modal" data-year="2025" type="button">2025年</button>
+                            </li>
+                        </ul>
                     </li>
                     <li>
                         <a href="https://forms.office.com/e/SPYqBPiedx" target="_blank" rel="noopener noreferrer">
@@ -45,7 +40,7 @@
             <div class="footer__info">
                 <h3>
                     <img src="<?php echo get_template_directory_uri(); ?>/assets/images/footer_logo.png?<?php echo date('YmdH'); ?>" alt="">
-                    <span>地場建設企業等と<br>スタートアップ企業との協業マッチング支援</span>
+                    <span>地場建設企業等とスタートアップ企業との<br>協業マッチング支援</span>
                 </h3>
                 <p class="footer__info__organizer">主催：<a style="text-decoration:underline" href="https://www.city.fukuoka.lg.jp/doro-gesuido/s-tyousei/hp/ibe.html" target="_blank" rel="noopener noreferrer">福岡市道路下水道局</a></p>
                 <div class="footer__info__operator">
@@ -56,7 +51,7 @@
                 <hr>
                 <div>
                     <p class="note">※この事業は有限責任監査法人トーマツが福岡市道路下水道局より受託し、実施しています。</p>
-                    <p class="copyright">&copy; Copyright 2025 地場建設企業等とスタートアップ企業との協業マッチング支援</p>
+                    <p class="copyright">&copy; Copyright 2026 地場建設企業等とスタートアップ企業との協業マッチング支援</p>
                 </div>
             </div>
 
@@ -75,16 +70,23 @@
         </div>
     </div>
     <div class="event-intro-section">
-        <div class="event-intro-title BeVietnamPro">2024</div>
-        <div class="event-intro-description">2024年度に開催したイベントを<span class="break">掲載します。</span></div>
+        <div class="event-intro-title"><span class="BeVietnamProItalic">2024</span>年</div>
+        <div class="event-intro-description">開催のイベント内容</div>
     </div>
     <div id="past-event-modal-content"></div>
 </div>
 <!-- 2025年度イベント用モーダル -->
-<div id="past-event-modal-2025" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:#f8f8f8; overflow:auto; z-index:9999;">
-    <div id="close-past-event-modal-2025">
-        <span class="close-icon">×</span>
-        <span class="close-label">閉じる</span>
+<div id="past-event-modal-2025" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:#fff; overflow:auto; z-index:9999;">
+    <div class="modal-header">
+        <div class="past-modal-title">過去のイベント: 2025</div>
+        <div id="close-past-event-modal-2025">
+            <span class="close-icon">×</span>
+            <span class="close-label">閉じる</span>
+        </div>
+    </div>
+    <div class="event-intro-section">
+        <div class="event-intro-title"><span class="BeVietnamProItalic">2025</span>年</div>
+        <div class="event-intro-description">開催のイベント内容</div>
     </div>
     <div id="past-event-modal-content-2025"></div>
 </div>

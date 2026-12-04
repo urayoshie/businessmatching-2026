@@ -31,7 +31,7 @@ mv
   }
 }
 .mv__img {
-  background-image: url("../images/mv_img.webp?20241030");
+  background-image: url("../images/mv_img_2026.webp?20260518-2");
   background-repeat: no-repeat;
   background-size: contain;
   width: 100%;
@@ -44,9 +44,14 @@ mv
     height: 43vw;
   }
 }
+@media screen and (max-width: 1150px) {
+  .mv__img {
+    left: 160px;
+  }
+}
 @media screen and (max-width: 768px) {
   .mv__img {
-    background-image: url("../images/mv_img_sp.webp?20241030");
+    background-image: url("../images/mv_img_sp_2026.webp?20260518");
     left: 56px;
     height: 130vw;
   }
@@ -57,6 +62,8 @@ needs
 ---*/
 .needs {
   scroll-margin-top: 160px;
+  position: relative;
+  overflow: visible;
 }
 @media screen and (max-width: 1640px) {
   .needs {
@@ -129,12 +136,6 @@ needs
   position: absolute;
   height: auto;
   right: 0;
-}
-.needs {
-  position: relative;
-  overflow: visible;
-}
-.needs-bg {
   z-index: 1;
   top: 50.5%;
   width: 17vw;
@@ -210,7 +211,7 @@ PROGRAM
 }
 @media screen and (max-width: 1640px) {
   .program__container h3 {
-    padding: 40px 0 56px 0;
+    padding: 40px 0 28px 0;
   }
 }
 @media screen and (max-width: 768px) {
@@ -221,22 +222,19 @@ PROGRAM
   .program__container__text br {
     display: none;
   }
-  .break {
-    display: block;
-  }
 }
 .program__container__text {
   text-align: center;
-  padding: 0 24px;
+  padding: 40px 80px;
+}
+@media screen and (max-width: 1640px) {
+  .program__container__text {
+    padding: 40px;
+  }
 }
 @media screen and (max-width: 768px) {
   .program__container__text {
-    padding: 0 10px;
-  }
-}
-@media screen and (max-width: 360px) {
-  .program__container__text {
-    padding: 0 4px;
+    padding: 40px 20px;
   }
 }
 .program__program__title {
@@ -344,7 +342,6 @@ PROGRAM
     height: 360px;
     min-height: 360px;
     padding: 24px;
-    border-radius: 8px;
     gap: 10px;
   }
 }
@@ -415,9 +412,47 @@ PROGRAM
   z-index: 1;
   padding-bottom: 4px;
 }
+@media screen and (max-width: 1440px) {
+  .program__container__box p.name {
+    font-size: 1.8rem;
+    letter-spacing: 0;
+  }
+  span.name-b,
+  p.name-b {
+    font-size: 2rem;
+  }
+}
+@media screen and (max-width: 1000px) {
+  .program__container__box p.name {
+    font-size: 2rem;
+  }
+  span.name-b,
+  p.name-b {
+    font-size: 2.4rem;
+  }
+}
 
 .program__container__box .detail {
   margin-top: auto;
+}
+.program__container__box p.detail {
+  font-size: 1.6rem;
+}
+@media screen and (max-width: 1640px) {
+  .program__container__box p.detail {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .program__container__box p.detail  {
+    font-size: 1.3rem;
+  }
+}
+
+.program__container__box .detail img {
+  width: 16px;
+  margin-left: 6px;
+  margin-bottom: 4px;
 }
 span.name-b {
   font-size: 2.4rem;
@@ -446,18 +481,6 @@ p.name-s {
 #program-04 .name-s {
   padding-bottom: 10px !important;
 }
-.between-space {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 30px 0;
-}
-@media screen and (max-width: 1200px) {
-  .between-space {
-    padding: 46px 0;
-  }
-}
 .add-space01 {
   margin-top: 10px
 }
@@ -468,54 +491,7 @@ p.name-s {
   justify-content: center;
   margin-top: 20px
 }
-/* .add-space .name {
-  padding-bottom: 20px !important;
-} */
-@media screen and (max-width: 1440px) {
-  .program__container__box p.name {
-    font-size: 1.8rem;
-    letter-spacing: 0;
-  }
-  span.name-b,
-  p.name-b {
-    font-size: 2rem;
-  }
-}
-@media screen and (max-width: 1000px) {
-  .program__container__box p.name {
-    font-size: 2rem;
-  }
-  span.name-b,
-  p.name-b {
-    font-size: 2.4rem;
-  }
-}
 
-p.detail.inactive {
-  color: rgba(255, 255, 255, 0.6);
-}
-.program__container__box p.detail {
-  font-size: 1.6rem;
-}
-@media screen and (max-width: 1640px) {
-  .program__container__box p.detail {
-    font-size: 1.4rem;
-  }
-}
-@media screen and (max-width: 768px) {
-  .program__container__box p.detail  {
-    font-size: 1.3rem;
-  }
-}
-.program__container__box .detail img {
-  width: 16px;
-  margin-left: 6px;
-  margin-bottom: 4px;
-}
-
-.modal-open {
-  overflow: hidden;
-}
 /*---
 NEWS
 ---*/
@@ -625,6 +601,7 @@ NEWS
     white-space: wrap;
   }
 }
+
 /*---
 SEMINAR・EVENT
 ---*/
@@ -643,58 +620,42 @@ SEMINAR・EVENT
   background: linear-gradient(to right, #FCA9BB, #F85F80);
   border-radius: 24px;
   overflow: hidden;
-
+}
+.new-seminar-event__wrapper_blue {
+  padding: 32px 0 56px;
+  color: #fff;
+  position: relative;
+  background: linear-gradient(to right, #80CBF4, #1586EE);
+  border-radius: 24px;
+  overflow: hidden;
 }
 
-/* 第3回 協業マッチングイベントリンクのスクロール調整 */
-#new-event1 {
+/* 協業マッチングイベントリンクのスクロール調整 */
+#news,
+#new-event1,
+#new-event2,
+#new-event3,
+#past-event {
   scroll-margin-top: 120px;
 }
 @media screen and (max-width: 768px) {
-  #new-event1 {
+  #news,
+  #new-event1,
+  #new-event2,
+  #new-event3,
+  #past-event {
     scroll-margin-top: 80px;
   }
 }
-.new-seminar-event-2025 {
-  padding: 0 120px !important;
+#new-event1 {
+  padding: 32px 0 0 !important;
 }
-@media screen and (max-width: 880px) {
-  .new-seminar-event-2025 {
-    padding: 0 60px !important;
-  }
-}
-@media screen and (max-width: 500px) {
-  .new-seminar-event-2025 {
-    padding: 0 30px !important;
-  }
-}
-.new-seminar-event-2025__wrapper {
-  padding: 80px 0 86px;
-  color: #fff;
-  position: relative;
-  background: linear-gradient(to right, #FCA9BB, #F85F80);
-  overflow: hidden;
-}
-@media screen and (max-width: 1640px) {
-  .new-seminar-event-2025__wrapper {
-    padding: 40px 0;
-  }
-}
-@media screen and (max-width: 768px) {
-  .new-seminar-event__wrapper {
-    padding: 20px 0 32px;
-  }
-}
-@media screen and (max-width: 500px) {
-  .new-seminar-event-2025__wrapper {
-    padding: 30px 0;
-  }
-}
+
 .event-bg {
   position: absolute;
   top: 1700px;
-  right: 0;
-  width: 17vw;
+  right: -100px;
+  width: 25vw;
   height: auto;
   z-index: -1;
 }
@@ -707,7 +668,6 @@ SEMINAR・EVENT
 @media screen and (max-width: 600px) {
   .event-bg {
     top: 2900px;
-    /* z-index: 1; */
   }
 }
 @media screen and (max-width: 500px) {
@@ -740,7 +700,8 @@ p.event-title {
   width: fit-content;
   margin: 8px auto 0;
 }
-.new-seminar-event__wrapper .sec-title {
+.new-seminar-event__wrapper .sec-title,
+.new-seminar-event__wrapper_blue .sec-title {
   width: 580px;
   border-top: 74px solid #fff;
   border-right: 50px solid transparent;
@@ -749,13 +710,15 @@ p.event-title {
   z-index: 1;
 }
 @media screen and (max-width: 1100px) {
-  .new-seminar-event__wrapper .sec-title {
+  .new-seminar-event__wrapper .sec-title,
+  .new-seminar-event__wrapper_blue .sec-title {
     width: 520px;
     margin-bottom: 60px;
   }
 }
 @media screen and (max-width: 768px) {
-  .new-seminar-event__wrapper .sec-title {
+  .new-seminar-event__wrapper .sec-title,
+  .new-seminar-event__wrapper_blue .sec-title {
     width: 440px;
     max-width: 96%;
     margin-bottom: 40px;
@@ -763,12 +726,14 @@ p.event-title {
   }
 }
 @media screen and (max-width: 500px) {
-  .new-seminar-event__wrapper .sec-title {
+  .new-seminar-event__wrapper .sec-title,
+  .new-seminar-event__wrapper_blue .sec-title {
     border-right: 40px solid transparent;
     border-top: 52px solid #fff;
   }
 }
-.new-seminar-event__wrapper .sec-title h2 {
+.new-seminar-event__wrapper .sec-title h2,
+.new-seminar-event__wrapper_blue .sec-title h2 {
   font-size: 3.6rem;
   font-weight: 600;
   position: absolute;
@@ -776,18 +741,21 @@ p.event-title {
   top: -53px;
 }
 @media screen and (max-width: 1100px) {
-  .new-seminar-event__wrapper .sec-title h2 {
+  .new-seminar-event__wrapper .sec-title h2,
+  .new-seminar-event__wrapper_blue .sec-title h2 {
     left: 40px;
   }
 }
 @media screen and (max-width: 768px) {
-  .new-seminar-event__wrapper .sec-title h2 {
+  .new-seminar-event__wrapper .sec-title h2,
+  .new-seminar-event__wrapper_blue .sec-title h2 {
     font-size: 2.8rem;
     top: -43px;
   }
 }
 @media screen and (max-width: 500px) {
-  .new-seminar-event__wrapper .sec-title h2 {
+  .new-seminar-event__wrapper .sec-title h2,
+  .new-seminar-event__wrapper_blue .sec-title h2 {
     font-size: 2.4rem;
     left: 16px;
     top: -38px;
@@ -811,6 +779,13 @@ p.event-title {
   .new-seminar-event__content {
     padding: 0 20px;
   }
+}
+/* セミナーイベント右カラムの区切り線 */
+.new-seminar-event__content__divider {
+  display: block;
+  width: 100%;
+  border-bottom: solid 1px #fff;
+  margin-bottom: 10px;
 }
 .new-seminar-event__content .small {
   font-size: 1.2rem;
@@ -914,13 +889,29 @@ p.event-title {
   }
 }
 .new-seminar-event__content__thema__title {
-  margin: 60px auto;
+  width: fit-content;
+  margin: 60px auto 120px auto;
+  text-align: center;
+}
+.new-seminar-event__content__thema__line {
+  width: 100%;
+  height: 0;
+  margin: 16px 0;
+  border: none;
+  border-top: 1px solid #fff;
+}
+.new-seminar-event__content__thema__end {
+  font-size: 2rem;
+  font-weight: 600;
   text-align: center;
 }
 @media screen and (max-width: 768px) {
   .new-seminar-event__content__thema__title {
     margin-bottom: 32px;
   }
+  .new-seminar-event__content__thema__end {
+  font-size: 1.6rem;
+}
 }
 .new-seminar-event__content__thema__title .small {
   font-size: 2rem;
@@ -954,10 +945,6 @@ p.event-title {
     margin-bottom: 10px;
   }
 }
-.new-seminar-event__content__ {
-  display: grid;
-  gap: 20px;
-}
 @media screen and (max-width: 1640px) {
   .new-seminar-event__content__program {
     gap: 16px;
@@ -988,6 +975,10 @@ p.event-title {
 }
 .new-seminar-event__content__program li p {
   line-height: 1.6;
+}
+.new-seminar-event__content__program__gap {
+  display: block;
+  margin-top: 1.6em;
 }
 .new-seminar-event__content__time {
   font-size: 2rem;
@@ -1024,6 +1015,23 @@ p.event-title {
   font-weight: 600;
   padding-bottom: 12px;
   margin-bottom: 4px;
+}
+.new-seminar-event__content__times__line {
+  width: 100%;
+  height: 0;
+  margin: 0 0 8px 0;
+  border: none;
+  border-top: 1px solid #fff;
+}
+.new-seminar-event__content__times__end {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #fff;
+}
+@media screen and (max-width: 500px) {
+ .new-seminar-event__content__times__end {
+    font-size: 1.2rem;
+  }
 }
 .new-seminar-event__content__date {
   font-size: 4rem;
@@ -1133,7 +1141,6 @@ p.event-title {
   background-color: #fff;
   color: #000;
 }
-
 .speaker-badge {
   display: inline-block;
   padding: 4px 12px;
@@ -1141,7 +1148,6 @@ p.event-title {
   border-radius: 20px;
   font-size: 1.6rem;
 }
-
 .speaker-header {
   padding: 24px 0;
   display: flex;
@@ -1149,34 +1155,28 @@ p.event-title {
   justify-content: flex-start;
   gap: 16px; 
 }
-
 .speaker-logo {
   width: 70px;
   height: auto;
   flex-shrink: 0;
   display: block;
 }
-
 .speaker-title {
   font-size: 2rem;
   margin-bottom: 16px;
 }
-
 .speaker-name {
   font-size: 2.4rem;
 }
-
 .speaker-history .history-heading {
   font-size: 1.6rem;
   margin-bottom: 8px;
 }
-
 .history-list {
   list-style: none;
   padding: 0;
   margin: 0;
 }
-
 .history-list li {
   position: relative;
   font-size: 1.6rem;
@@ -1198,7 +1198,6 @@ p.event-title {
   margin-left: 5.5em; /* 日付＋&emsp;と同じ幅に調整 */
 }
 @media screen and (max-width: 768px) {
-  .history-list span.break,
   .history-list .indent {
     margin-left: 5.8em;
   }
@@ -1221,24 +1220,37 @@ p.event-title {
     font-size: 2rem;
   }
 }
+.seminar_title_2026 {
+  margin-bottom: 40px;
+}
 .new-seminar-event__content__speaker__subtitle {
   font-weight: 600;
+  font-size: 2rem;
   padding: 32px 0;
   display: flex;
   align-items: center;
   border-top: solid 1px #fff;
   border-bottom: solid 1px #fff;
   justify-content: center;
+  margin-bottom: 32px;
 }
 @media screen and (max-width: 1640px) {
   .new-seminar-event__content__speaker__subtitle {
-    font-size: 2rem;
     padding: 28px 0;
   }
 }
 @media screen and (max-width: 500px) {
   .new-seminar-event__content__speaker__subtitle {
+    font-size: 1.8rem;
     padding: 16px 0;
+  }
+}
+.br-375 {
+  display: none;
+}
+@media screen and (max-width: 375px) {
+  .br-375 {
+    display: block;
   }
 }
 .new-seminar-event__content__speaker__subtitle img {
@@ -1251,7 +1263,7 @@ p.event-title {
   }
 }
 .new-seminar-event__speaker {
-  margin-top: 32px;
+  margin-top: 35px;
   display: flex;
   gap: 35px;
   flex-wrap: wrap;
@@ -1269,6 +1281,7 @@ p.event-title {
 }
 @media screen and (max-width: 1220px) {
   .new-seminar-event__speaker {
+    margin-top: 20px;
     gap: 20px;
   }
   .new-seminar-event__speaker li[data-target="modal12"],
@@ -1413,62 +1426,6 @@ p.event-title {
   color: #222;
   line-height: 1;
 }
-.new-seminar-event__speaker__booth {
-  margin-top: 32px;
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  gap: 1.8vw;
-}
-@media screen and (max-width: 1180px) {
-  .new-seminar-event__speaker__booth {
-    grid-template-columns: 1fr 1fr;
-    max-width: 580px;
-    margin: auto;
-    margin-top: 32px;
-  }
-}
-@media screen and (max-width: 1000px) {
-  .new-seminar-event__speaker__booth {
-    grid-template-columns: 1fr 1fr;
-    max-width: inherit;
-    gap: 20px;
-  }
-}
-@media screen and (max-width: 500px) {
-  .new-seminar-event__speaker__booth {
-    grid-template-columns: 1fr;
-  }
-}
-.new-seminar-event__speaker__booth li {
-  background-color: #fff;
-  border-radius: 8px;
-}
-@media screen and (max-width: 500px) {
-  .new-seminar-event__speaker__booth li {
-    width: 80%;
-    margin: auto;
-  }
-}
-.new-seminar-event__speaker__booth li a {
-  padding: 16px 12px;
-  display: block;
-}
-@media screen and (max-width: 1000px) {
-  .new-seminar-event__speaker__booth li a {
-    padding: 32px 20px;
-  }
-}
-@media screen and (max-width: 500px) {
-  .new-seminar-event__speaker__booth li a {
-    padding: 20px 16px;
-  }
-}
-.new-seminar-event__speaker__booth li h4 {
-  color: #222;
-  font-size: 1.6rem;
-  font-weight: 600;
-  text-align: center;
-}
 .new-seminar-event__description {
   font-size: 2rem;
   text-align: center;
@@ -1508,7 +1465,6 @@ p.event-title {
   aspect-ratio: 16/9;
   margin-top: 8px;
 }
-
 .speaker__modal {
   display: none;
   height: 100vh;
@@ -1634,209 +1590,16 @@ p.event-title {
   font-weight: 400;
 }
 
-#event::before {
-  content: "";
-  background-image: url("../../assets/images/bg02.png");
-  background-size: contain;
-  background-repeat: no-repeat;
-  width: 24%;
-  height: 20vw;
-  display: block;
-  position: absolute;
-  top: -6%;
-  left: 30px;
-  z-index: 1;
-}
-@media screen and (max-width: 500px) {
-  #event::before {
-    width: 36%;
-    height: 30vw;
-    top: -4%;
-    left: 16px;
-  }
-}
-/* アーカイブ動画のスタイル ここから */
-.program-end-message {
-  text-align: center;
-  position: relative;
-  margin-bottom: 40px;
-}
-
-.program-end-message p {
-  display: inline-block;
-  color: #fff;
-  font-size: 2.4rem;
-  position: relative;
-  padding-bottom: 60px;
-}
-@media screen and (max-width: 768px) {
-  .program-end-message p {
-    font-size: 2.0rem;
-    padding-bottom: 40px;
-  }
-}
-@media screen and (max-width: 400px) {
-  .program-end-message p {
-    font-size: 1.8rem;
-  }
-}
-.program-end-message::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  margin: auto;
-  height: 1px;
-  background-color: #fff;
-  width: 100%;
-  max-width: 100%;
-  top: 50%;
-  z-index: 0;
-}
 .program-section {
   color: #fff;
   padding: 40px;
-}
-.program-section-04 {
-  color: #fff;
-  padding: 40px 40px 0 40px;
 }
 @media screen and (max-width: 768px) {
   .program-section {
     padding: 20px;
   }
-  .program-section-04 {
-    padding: 20px 20px 0 20px;
-  }
-}
-.archive-video-section {
-  background: linear-gradient(to right, #FB7693, #F61243);
-  color: #fff;
-  padding: 56px 20px;
-  margin: 40px 0 64px 0;
-}
-@media screen and (max-width: 768px) {
-  .archive-video-section {
-    padding: 20px;
-    margin: 40px 0;
-  }
-}
-.archive-video-title {
-  text-align: center;
-  font-size: 2.4rem;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-@media screen and (max-width: 768px) {
-  .archive-video-title {
-    font-size: 2.0rem;
-  }
-}
-.archive-video-description {
-  text-align: center;
-  margin-bottom: 20px;
-  font-size: 2.0rem;
-}
-@media screen and (max-width: 768px) {
-  .archive-video-description {
-    font-size: 1.8rem;
-  }
-  
-}
-.archive-video-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-  max-width: 1175px;
-  margin: 0 auto;
-}
-@media screen and (max-width: 1640px) {
-  .archive-video-grid {
-    max-width: 1080px;
-  }
-}
-@media screen and (max-width: 1280px) {
-  .archive-video-grid {
-    max-width: 1040px;
-    gap: 10px;
-  }
-}
-@media screen and (max-width: 1230px) {
-  .archive-video-grid {
-    gap: 0;
-  }
-}
-.archive-video-card {
-  color: #fff;
-  padding: 20px;
-  box-sizing: border-box;
-}
-@media screen and (max-width: 530px) {
-  .archive-video-card {
-    padding: 10px 4px;
-  }
-}
-.archive-video-thumb {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  margin-bottom: 16px;
-  overflow: hidden;
-}
-@media screen and (max-width: 620px) {
-  .archive-video-thumb {
-    margin-bottom: 6px;
-  }
 }
 
-.archive-video-thumb iframe.video {
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-.archive-video-time {
-  list-style: none;
-  padding: 0;
-  font-size: 1.6rem;
-  line-height: 1.8;
-}
-.archive-video-time .time {
-  display: inline-block;
-  min-width: 60px;
-}
-.archive-video-time .label {
-  display: inline-block;
-}
-@media screen and (max-width: 500px) {
-  .archive-video-time {
-    font-size: 1.4rem;
-  }
-}
-.archive-video-time li {
-  display: flex;
-  border-bottom: 1px solid #fff;
-  padding-bottom: 6px;
-  margin-bottom: 6px;
-}
-@media (max-width: 620px) {
-  .archive-text-break-01 {
-    display: block;
-  }
-}
-@media (max-width: 530px) {
-  .archive-text-break-02 {
-    display: block;
-  }
-}
-/* レスポンシブ対応：1060px未満は1列レイアウト */
-@media screen and (max-width: 1060px) {
-  .archive-video-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* アーカイブ動画のスタイル ここまで */
 /*---
 関連リンク
 ---*/
@@ -1845,7 +1608,7 @@ p.event-title {
   background-color: #FFF2F5;
 }
 .past__event__container {
-  padding: 32px 0;
+  padding: 40px 0 80px 0;
 }
 .past__event__container .sec-title {
   margin-bottom: 32px !important;
@@ -1855,7 +1618,6 @@ p.event-title {
   text-align: center;
   padding: 24px 0;
   line-height: 1;
-  font-style: italic;
   font-weight: 600;
 }
 @media screen and (max-width: 500px) {
@@ -1863,24 +1625,42 @@ p.event-title {
     padding: 1em;
   }
 }
+/* 横並びスペース調整 */
+.past__event__list {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+/* 横並びボックスの幅と中央寄せを安定化 */
 .past__event__box {
   background-color: #fff;
-  max-width: 600px;
+  width: 470px;
+  max-width: 100%;
   padding-bottom: 24px;
   border-radius: 16px;
-  margin: 0 auto;
+  flex: 0 0 470px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
-@media screen and (max-width: 1000px) {
+@media screen and (max-width: 1280px) {
   .past__event__box {
-    max-width: 400px;
+   flex: 0 0 370px;
   }
 }
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 900px) {
+  .past__event__list {
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+  }
   .past__event__box {
-    max-width: 300px;
+    width: 100%;
+    max-width: 340px;
+    flex-basis: auto;
   }
 }
-
 /*---
 下層ページ共通
 ---*/
@@ -2216,9 +1996,9 @@ post(投稿個別ページ）
 }
 .event-application-btn {
   display: inline-flex;
-  background-color: #34A5DE;
+  background-color: #F97F99;
   color: #fff;
-  border: solid 2px #34A5DE;
+  border: solid 2px #F97F99;
   border-radius: 8px;
   padding: 16px 60px;
   align-items: center;
@@ -2227,7 +2007,7 @@ post(投稿個別ページ）
   font-weight: 600;
 }
 .event-application-btn:hover {
-  background-color: rgba(52, 165, 222, 1);
+  background-color: rgba(249, 127, 153, 1);
 }
 @media screen and (max-width: 768px) {
   .event-application-btn {
@@ -2252,4 +2032,95 @@ post(投稿個別ページ）
     width: 10px;
     margin-left: 12px;
   }
+}
+
+/*---
+プライバシーポリシーページ
+---*/
+.privacy-policy h3 {
+  text-align: center;
+}
+@media screen and (max-width: 500px) {
+  .privacy-policy h3 {
+    font-size: 2rem;
+  }
+}
+.privacy-policy__description {
+  font-size: 2rem;
+}
+@media screen and (max-width: 1640px) {
+  .privacy-policy__description {
+    font-size: 1.6rem;
+  }
+}
+@media screen and (max-width: 768px) {
+  .privacy-policy__description {
+    margin-bottom: 0;
+  }
+}
+@media screen and (max-width: 500px) {
+  .privacy-policy__description {
+    font-size: 1.4rem;
+  }
+}
+.privacy-policy__item-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+@media screen and (max-width: 768px) {
+  .privacy-policy__item-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+.privacy-policy__item {
+  text-align: center;
+  display: grid;
+  gap: 36px;
+  padding: 40px 16px;
+}
+@media screen and (max-width: 768px) {
+  .privacy-policy__item {
+    gap: 28px;
+  }
+}
+.privacy-policy__item:first-child {
+  border-right: solid 1px #222;
+}
+@media screen and (max-width: 768px) {
+  .privacy-policy__item:first-child {
+    border-right: none;
+    border-bottom: solid 1px #222;
+  }
+}
+@media screen and (max-width: 1640px) {
+  .privacy-policy__item__text {
+    font-size: 2rem;
+  }
+}
+.privacy-policy__item__text.organizer {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+.privacy-policy__item a {
+  display: inline-block;
+  border: solid 1px #222;
+  border-radius: 8px;
+  padding: 2px 32px;
+  width: fit-content;
+  margin: auto;
+}
+.privacy-policy__item a p {
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+@media screen and (max-width: 1640px) {
+  .privacy-policy__item a p {
+    font-size: 1.6rem;
+  }
+}
+.privacy-policy__item a p img {
+  width: 20px;
+  margin-left: 4px;
+  margin-top: 2px;
 }
